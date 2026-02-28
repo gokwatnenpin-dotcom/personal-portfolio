@@ -1,0 +1,28 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient(to right, black, rgb(63, 63, 199), purple);
+    text-align: center;
+    color: #fff;
+}
+#gg{
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+    top: 50px;
+}
+#po{
+    position: relative;
+    top: 70px;
+    color: rgb(197, 197, 207);
+    text-align: center;
+}
+#rr{
+    text-align: center;
+}
+a{
+    color: bisque;
+}
